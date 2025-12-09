@@ -1,0 +1,44 @@
+{
+  "conferences": [
+    {
+      "name": "PyCon 2025",
+      "theme": "Python for Everyone",
+      "location": "Paris, France",
+      "start_date": "2025-06-10",
+      "end_date": "2025-06-13",
+      "description": "Annual Python conference with talks, sprints and tutorials."
+    },
+    {
+      "name": "DataConf 2025",
+      "theme": "Data Science & Engineering",
+      "location": "Lyon, France",
+      "start_date": "2025-09-01",
+      "end_date": "2025-09-03",
+      "description": "Conference focused on data engineering and applied ML."
+    },
+    {
+      "name": "WebDev Summit",
+      "theme": "Modern Web",
+      "location": "Remote",
+      "start_date": "2025-11-20",
+      "end_date": "2025-11-22",
+      "description": "Talks and workshops about modern web development.",
+      "sessions": [
+        {
+          "title": "Modern JavaScript Patterns",
+          "start_time": "2025-11-20T10:00",
+          "end_time": "2025-11-20T11:00",
+          "room": "Main Hall",
+          "topic": "JavaScript best practices and patterns"
+        },
+        {
+          "title": "Building Accessible UIs",
+          "start_time": "2025-11-20T11:30",
+          "end_time": "2025-11-20T12:15",
+          "room": "Room B",
+          "topic": "Accessibility techniques for web developers"
+        }
+      ]
+    }
+  ]
+}

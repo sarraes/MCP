@@ -1,10 +1,29 @@
 {
-    "servers":
-    {
-        "sayHello":{
-        "type": "stdio",
-        "command": "uv",
-        "args": ["run", "main.py"]
+    "servers": {
+        "sayHello": {
+            "type": "stdio",
+            "command": "uv",
+            "args": ["run", "main.py"]
+        },
+        "MathTools": {
+            "type": "stdio",
+            "command": "uv",
+            "args": ["run", "calculate.py"]
+        },
+        "flightInfo": {
+            "type": "stdio",
+            "command": "uv",
+            "args": ["run", "flights_server.py"]
+        },
+        "OpenLibrary Assistant": {
+            "type": "stdio",
+            "command": "uv",
+            "args": ["run", "openlibrary_mcp.py"]
+        },
+        "Conference Assistant": {
+            "type": "stdio",
+            "command": "uv",
+            "args": ["run", "mcp_server.py"]
         }
     }
 }
